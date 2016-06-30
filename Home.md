@@ -19,9 +19,11 @@ https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin
 
 ## Configuration
 
+TODO
 
 ## Ticket handling
 
+TODO
 
 ## Release Notes
 
