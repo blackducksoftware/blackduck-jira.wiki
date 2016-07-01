@@ -44,12 +44,14 @@ https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin
 IMPORTANT : the User that saves the configuration is used to create/manage the tickets
 
 
-
-
-
 ## Ticket handling
 
-TODO
+- The Jira Projects configured in the mappings, must have the Issue Type of Task in order to create tickets
+- To close tickets based on violation overrides, the Jira Project must have :
+  -- The Issue status of Done
+  -- A workflow that has a clear transition from the initial status to Done
+- To re-open tickets that have been closed, the workflow of the Project must have a transition from Done to the initial status. And the transition must be called Reopen.
+
 
 ## Release Notes
 
