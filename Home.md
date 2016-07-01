@@ -16,10 +16,36 @@ Refer to the Atlassian SDK documentation for further information on installing a
 
 https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin-sdk-and-build-a-project
 
+## Installation
+
+1. Log into Jira as a System Admin
+2. Go to the "Add-ons" section
+3. Go to "Manage add-ons"
+4. Click "Upload add-on" and select the hub-jira jar file
+5. Click Upload
 
 ## Configuration
 
-TODO
+1. Log into Jira as a System Admin
+2. Go to the "Add-ons" section
+3. Go to Hub Admin
+4. Configure Server connection configuration
+5. Go to Hub Jira (still in the "Add-ons" section)
+6. In the section "Interval"
+ a. In the field "Interval between updates (in minutes)", please enter the amount of time to wait before the plugin should wake up and check for Hub notifications and perform the necessary actions.
+7. In the section "Project Mapping"
+ a. Enter the Jira Project in the left text field, and enter the Hub Project in the right text field
+ b. IMPORTANT : the Jira Project must have the issue type of Task
+ c. To add more mappings, Click the "Add Project Mapping" button
+8. In the section "Ticket Criteria"
+ a. In the section "Create tickets for the selected policy violations"
+  i. Select the Policy violations that you want tickets for created for
+9. Click Save in order to save the configuration
+IMPORTANT : the User that saves the configuration is used to create/manage the tickets
+
+
+
+
 
 ## Ticket handling
 
