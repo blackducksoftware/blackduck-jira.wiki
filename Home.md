@@ -53,7 +53,7 @@ IMPORTANT : the User that saves the configuration is used to create/manage the t
 - To re-open tickets that have been closed, the workflow of the Project must have a transition from Done to the initial status. And the transition must be called Reopen.
 
 Example Workflow : 
-
+![](https://github.com/blackducksoftware/hub-jira/blob/master/WorkflowExample.png)
 
 ## Release Notes
 
