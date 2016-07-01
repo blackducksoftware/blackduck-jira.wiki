@@ -6,7 +6,7 @@
 
  You must install the SDK before you can build this version of the plugin. To build the plugin, you must do the following:
 
-1. atlas-mvn clean - This removes the target folder and its contents (if it exists), providing you with a clean workspace in which to build.
+1. atlas-mvn clean - This removes the target folder and its contents (if it exists), providing you with a clean workspace in which to build. 
 
 2. atlas-mvn package - This creates the local target folder, compiles the source, and create the plugin jar file.  Then, you install this plugin jar file (file name hub-jira-1.0.0.jar) into the Add-Ons section of your Jira server.
     
@@ -54,6 +54,22 @@ IMPORTANT : the User that saves the configuration is used to create/manage the t
 
 Working Example Workflow : 
 ![](https://github.com/blackducksoftware/hub-jira/blob/master/WorkflowExample.png)
+
+
+## Usage
+
+- Tickets will only be created if :
+    - A Component in the Hub violates a Policy Rule
+    - That Policy Rule is selected in the Hub Jira config
+    - That Hub Project is mapped to a Jira Project
+- Tickets will only be closed if :
+    - A Component in the Hub with a violation has that violation overriden
+    - That Policy Rule is selected in the Hub Jira config
+    - That Hub Project is mapped to a Jira Project
+- Tickets will only be re-opened if : 
+    - A ticket is created for a Component in the Hub that violates a Policy Rule
+    - That ticket gets closed
+    - Then the Component in the Hub Project gets removed, and then re-added for some reason and triggers the same violation
 
 ## Release Notes
 
