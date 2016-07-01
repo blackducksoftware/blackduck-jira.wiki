@@ -32,14 +32,14 @@ https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin
 4. Configure Server connection configuration
 5. Go to Hub Jira (still in the "Add-ons" section)
 6. In the section "Interval"
- a. In the field "Interval between updates (in minutes)", please enter the amount of time to wait before the plugin should wake up and check for Hub notifications and perform the necessary actions.
+    a. In the field "Interval between updates (in minutes)", please enter the amount of time to wait before the plugin should wake up and check for Hub notifications and perform the necessary actions.
 7. In the section "Project Mapping"
- a. Enter the Jira Project in the left text field, and enter the Hub Project in the right text field
- b. IMPORTANT : the Jira Project must have the issue type of Task
- c. To add more mappings, Click the "Add Project Mapping" button
+    a. Enter the Jira Project in the left text field, and enter the Hub Project in the right text field
+    b. IMPORTANT : the Jira Project must have the issue type of Task
+    c. To add more mappings, Click the "Add Project Mapping" button
 8. In the section "Ticket Criteria"
- a. In the section "Create tickets for the selected policy violations"
-  i. Select the Policy violations that you want tickets for created for
+    a. In the section "Create tickets for the selected policy violations"
+        i. Select the Policy violations that you want tickets for created for
 9. Click Save in order to save the configuration
 IMPORTANT : the User that saves the configuration is used to create/manage the tickets
 
@@ -48,8 +48,8 @@ IMPORTANT : the User that saves the configuration is used to create/manage the t
 
 - The Jira Projects configured in the mappings, must have the Issue Type of Task in order to create tickets
 - To close tickets based on violation overrides, the Jira Project must have :
-  -- The Issue status of Done
-  -- A workflow that has a clear transition from the initial status to Done
+    - The Issue status of Done
+    - A workflow that has a clear transition from the initial status to Done
 - To re-open tickets that have been closed, the workflow of the Project must have a transition from Done to the initial status. And the transition must be called Reopen.
 
 
