@@ -41,7 +41,7 @@ https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin
     - In the section "Create tickets for the selected policy violations"
         - Select the Policy violations that you want tickets for created for
 9. Click Save in order to save the configuration
-IMPORTANT : the User that saves the configuration is used to create/manage the tickets
+    - IMPORTANT : the User that saves the configuration is used to create/manage the tickets
 
 
 ## Ticket handling
