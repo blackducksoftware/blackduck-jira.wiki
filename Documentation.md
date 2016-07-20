@@ -1,5 +1,6 @@
 ### Pre-requisites
 - Must have the hub-atlassian-config plugin installed and configured on your Jira server. https://github.com/blackducksoftware/hub-atlassian-config
+- Atlassian JIRA 6.4 
 
 ## Installation
 
