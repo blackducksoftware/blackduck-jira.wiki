@@ -1,1 +1,1 @@
-Welcome to the hub-jira wiki!
+Release Notes:  https://github.com/blackducksoftware/hub-jira/wiki/Release-Notes
