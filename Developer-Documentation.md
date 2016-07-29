@@ -1,6 +1,4 @@
-# Developer Documentation
-
-## Design Overview
+# Design Overview
 
 The following pertains to v1.0.1-SNAPSHOT:
 
