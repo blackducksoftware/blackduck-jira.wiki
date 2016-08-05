@@ -21,8 +21,8 @@ The following pertains to v1.0.1-SNAPSHOT:
 ### Package Structure
 
 At a high level, the plugin consists of the following components (the bolded names are the corresponding package names):
-* **config**
-* **task**, periodically run by JIRA
+* **config**: the configuration screen
+* **task**: periodically run by JIRA
   * **conversion** of hub notifications to events
   * **issue** creation
 
