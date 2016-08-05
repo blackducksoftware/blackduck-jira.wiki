@@ -18,6 +18,8 @@ https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin
 
 The following pertains to v1.0.1-SNAPSHOT:
 
+### Packages
+
 At a high level, the plugin consists of the following components (the bolded names are the corresponding package names):
 * **config**
 * **task**, periodically run by JIRA
