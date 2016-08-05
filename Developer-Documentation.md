@@ -21,8 +21,10 @@ The following pertains to v1.0.1-SNAPSHOT:
 At a high level, the plugin consists of the following components (the bolded names are the corresponding package names):
 * **config**
 * **task**, periodically run by JIRA
-  * **conversion **of hub notifications to events
-  * **issue **creation
+  * **conversion** of hub notifications to events
+  * **issue** creation
+
+### Major task classes
 
 * HubJiraTask is a task, periodically invoked by JIRA, scheduled by HubMonitor.
   * Figures out the notification date range to request
