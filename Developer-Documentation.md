@@ -33,13 +33,14 @@ The task invokes TicketGenerator to read recent notifications from the Hub, a Co
 
 The important classes are:
 
-* HubJiraTask is a task, periodically invoked by JIRA, scheduled by HubMonitor.
-  * Figures out the notification date range to request
-  * Uses ticketGenerator to generate JIRA issues (tickets)
-* TicketGenerator: 
-  * Uses the NotificationService to fetch notifications from the Hub.
-  * Uses JiraNotificationProcessor to generate Events from those notifications. An event contains a set of instructions for JiraIssueHandler (everything it needs to know about the issue to generate).
-  * Uses JiraIssueHandler to generate a JIRA issue for each event.
+* The task (HubJiraTask) is scheduled by HubMonitor and periodically invoked by JIRA. HubJiraTask:
+  * Calculates the notification date range to request
+  * Instantiates the services needed 
+  * Invokes TicketGenerator to do the work (read notifications and create/re-open/comment-on a Jira Issues)
+* TicketGenerator:
+  * Uses NotificationService to fetch notifications from the Hub
+  * Uses JiraNotificationProcessor to translate them into Events. An event contains a set of instructions for JiraIssueHandler (everything it needs to know about the issue to create/re-open/comment-on).
+  * Uses JiraIssueHandler to create/re-open/close/comment-on one issue per Event.
 * JiraNotificationProcessor uses ConverterLookupTable to get, for each incoming notification, the appropriate Converter.
 * ConverterLookupTable has a Map that maps notification types (NotificationItem subclasses) to converters.
 * A Converter converts a notification into one or more Events. Each Converter is notification-type-specific.
