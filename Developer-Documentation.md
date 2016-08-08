@@ -29,7 +29,7 @@ At a high level, the plugin consists of the following components (the bolded nam
 
 ### Task Workflow / Classes
 
-The task invokes TicketGenerator to read recent notifications from the Hub, a Converter converts each notification to one or more Events (an Event is a set of instructions for JiraIssueHandler), and JiraIssueHandler creates/re-opens/comments-on a Jira Issue (ticket).
+The task reads recent notifications from the Hub, converts each notification to zero, one, or multiple Events (an Event is a set of instructions on what needs to be done in JIRA), and finally acts on each Event to create/re-open/comment-on a Jira Issue (ticket).
 
 The important classes are:
 
