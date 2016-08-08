@@ -25,6 +25,7 @@ At a high level, the plugin consists of the following components (the bolded nam
 * **task**: periodically run by JIRA
   * **conversion** of hub notifications to events
   * **issue** creation
+* **common**: classes used by both config and task classes
 
 ### Task Workflow / Classes
 
