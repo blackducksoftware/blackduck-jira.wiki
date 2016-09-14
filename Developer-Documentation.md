@@ -47,7 +47,5 @@ The important classes are:
 * An Event may be a PolicyEvent or a VulnerabilityEvent. Their interface is the identical, but they use type-specific overridden methods to generate the values they return (e.g. getUniquePropertyKey(), getIssueSummary(), getIssueDescription(), etc.).
 * JiraIssueHandler knows how to create/update issues in JIRA. An Event tells it what to do.
 
-![Design Diagram](https://github.com/blackducksoftware/hub-jira/tree/master/src/main/resources/Design_v01.png)
-
 ![Design Diagram](https://github.com/blackducksoftware/hub-jira/blob/master/src/main/resources/Design_v01.png)
 
