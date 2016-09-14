@@ -49,3 +49,5 @@ The important classes are:
 
 ![Design Diagram](https://github.com/blackducksoftware/hub-jira/tree/master/src/main/resources/Design_v01.png)
 
+![Design Diagram](https://github.com/blackducksoftware/hub-jira/blob/master/src/main/resources/Design_v01.png)
+
