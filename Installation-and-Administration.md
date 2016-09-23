@@ -1,5 +1,5 @@
 ### Pre-requisites
-- Must have the hub-atlassian-config plugin installed and configured on your Jira server. https://github.com/blackducksoftware/hub-atlassian-config
+- Must have the Hub configuration plugin (hub-atlassian-config) plugin installed and configured on your Jira server. https://github.com/blackducksoftware/hub-atlassian-config
 - Atlassian JIRA 6.4 
 - JIRA Projects have Issue type "Task"
 - JIRA Projects workflow meet the requirements specified under Ticket Handling (below)
