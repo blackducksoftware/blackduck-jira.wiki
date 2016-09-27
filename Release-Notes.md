@@ -1,5 +1,16 @@
 Release Notes
 
+2.0.0
+
+* Creating our own Issue Types
+* Creating our own Custom Fields
+* Creating our own Screens
+* Creating our own Field Configuration
+* Creating our own Workflow
+* Mapping our Jira Objects to mapped Jira Projects
+* Handling Vulnerability notifications and Clearing notifications
+* Hub Jira Configuration now shows errors that occurred during job run (Hub connection, ticket creation, permission errors, etc)
+
 1.0.0
 
 * Hub Jira configuration located in the Add-Ons section.
