@@ -25,9 +25,10 @@ At a high level, the plugin consists of the following components (the bolded nam
 * **task**: periodically run by JIRA
   * **conversion** of hub notifications to events
   * **issue** creation
+  * **setup** of Hub-specific JIRA objects (Issue Types, etc.)
 * **common**: classes used by both config and task classes
 
-### Task Workflow / Classes
+### Task Processing / Classes
 
 The task reads recent notifications from the Hub, converts each notification to zero, one, or multiple Events (an Event is a set of instructions on what needs to be done in JIRA), and finally acts on each Event to create/re-open/comment-on a Jira Issue (ticket).
 
