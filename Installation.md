@@ -7,7 +7,7 @@
 4. Click "Upload add-on" and select the hub-jira jar file
 5. Click Upload
 
-# Marketplace download
+# Atlassian Marketplace download
 1. Log into Jira as a System Admin
 2. Go to the "Add-ons" section
 3. Go to "Find new add-ons"
