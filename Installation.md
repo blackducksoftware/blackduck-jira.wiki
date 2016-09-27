@@ -1,5 +1,7 @@
 ## Installation
 
+Be sure to review the Prerequisites section on the Usage and Administration page for your version of the plugin.
+
 # Manual Upload
 1. Log into Jira as a System Admin
 2. Go to the "Add-ons" section
