@@ -2,6 +2,8 @@
 
 [Version 1.0 Usage and Administration](https://github.com/blackducksoftware/hub-jira/wiki/1.0.0--Usage-and-Administration)
 
+[Version 2.0 Usage and Administration](https://github.com/blackducksoftware/hub-jira/wiki/2.0.0-Usage-and-Administration)
+
 [Feature Support by Hub Version](https://github.com/blackducksoftware/hub-jira/wiki/Feature-Support-by-Hub-Version)
 
 [Release Notes](https://github.com/blackducksoftware/hub-jira/wiki/Release-Notes)
