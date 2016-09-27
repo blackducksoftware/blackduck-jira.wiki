@@ -30,10 +30,17 @@
     3. 5 Custom fields - Hub Project, Hub Project Version, Hub Component, Hub Component Version, and Hub Policy Rule.
         * Hub Project, Hub Project Version, Hub Component, Hub Component Version are mapped to both the screens (Hub Policy Screen and Hub Security Screen)
         * Hub Policy Rule is only mapped to Hub Policy Screen
+    4. 1 Field Configuration - The Hub Field Configuration includes all of the default fields including our custom fields and makes all fields Optional except for summary and issuetype
+    5. 1 workflow - we import our Hub Workflow, see the following image
 
 Hub Workflow : 
 ![](https://github.com/blackducksoftware/hub-jira/blob/master/Hub Workflow.png)
 
+    6. The screens are mapped to our issue types
+    7. Our Issue Types will be added to the Jira Projects that have been configured in the Project Mapping
+    8. Our workflow will be assigned to our Issue Types in the Jira Projects that have been configured in the Project Mapping
+
+- In all future runs the scheduled job will attempt to setup/validate all of the things we create in order to maintain the environment that we expect
 
 ## Usage
 
