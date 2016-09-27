@@ -16,7 +16,7 @@ https://developer.atlassian.com/docs/getting-started/set-up-the-atlassian-plugin
 
 # Design Overview
 
-The following pertains to v1.0.1-SNAPSHOT:
+The following pertains to v2.0:
 
 ### Package Structure
 
