@@ -2,6 +2,7 @@ Release Notes
 
 2.0.0
 
+* Support for 6.4.0 to 7.0.11
 * Creating our own Issue Types
 * Creating our own Custom Fields
 * Creating our own Screens
