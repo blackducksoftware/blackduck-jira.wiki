@@ -34,7 +34,11 @@ The task reads recent notifications from the Hub, converts each notification to 
 
 The important classes are:
 
-* The task (HubJiraTask) is scheduled by HubMonitor and periodically invoked by JIRA. HubJiraTask:
+* The task (JiraTask) is scheduled by HubMonitor and periodically invoked by JIRA. JiraTask interacts extensively with JIRA, while HubJiraTask interacts with the Hub. JiraTask:
+  * Reads the configuration details
+  * Creates Hub-specific JIRA objects
+  * Invokes HubJiraTask
+* HubJiraTask
   * Calculates the notification date range to request
   * Instantiates the services needed 
   * Invokes TicketGenerator to do the work (read notifications and create/re-open/comment-on a Jira Issues)
