@@ -1,4 +1,4 @@
-[Installation and Administration](https://github.com/blackducksoftware/hub-jira/wiki/Installation and Administration)
+[Version 1.0.0 Installation and Administration](https://github.com/blackducksoftware/hub-jira/wiki/1.0.0--Usage-and-Administration)
 
 [Feature Support by Hub Version](https://github.com/blackducksoftware/hub-jira/wiki/Feature-Support-by-Hub-Version)
 
