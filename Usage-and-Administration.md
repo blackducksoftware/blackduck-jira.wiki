@@ -45,14 +45,17 @@ Hub Workflow :
 ## Usage
 
 - Tickets will only be created if :
-    - A Component in the Hub violates a Policy Rule
+    1. For Policy Violations : 
+        - A Component in the Hub violates a Policy Rule (creates a Hub Policy Violation issue)
+        - That Policy Rule is selected in the Hub Jira config
+        - That Hub Project is mapped to a Jira Project
+    2. For Vulnerabilities :
+        - A Component in the Hub is added to the BOM which has vulnerabilities
+        - That Hub Project is mapped to a Jira Project
+- Policy Violation Tickets will only be Resolved if :
+    - A Component in the Hub with a violation has that violation overriden OR that Component is removed from the BOM
     - That Policy Rule is selected in the Hub Jira config
     - That Hub Project is mapped to a Jira Project
-- Tickets will only be closed if :
-    - A Component in the Hub with a violation has that violation overriden
-    - That Policy Rule is selected in the Hub Jira config
-    - That Hub Project is mapped to a Jira Project
-- Tickets will only be re-opened if : 
-    - A ticket is created for a Component in the Hub that violates a Policy Rule
-    - That ticket gets closed
-    - Then the Component in the Hub Project gets removed, and then re-added for some reason and triggers the same violation
+- Policy Violation Tickets will only be re-opened if : 
+    - They have the Resolved status (Policy Violation Tickets will not be re-opened by the plugin if the status is Closed)
+    - The Component in the Hub with a violation has the violation override removed OR that Component is re-added to the BOM
