@@ -8,7 +8,7 @@ Release Notes
 . All vulnerabilities generated for your mapped project will generate tickets
 1. Handling deletions
 . Any removal of policy violations, overrides or vulnerabilities will resolve tickets (3.3.1 required)
-1. Hub Jira Configuration now shows errors that occurred during job run (Hub connection, ticket creation, permission errors, etc)
+1. Hub JIRA Configuration now shows errors that occurred during job run (Hub connection, ticket creation, permission errors, etc)
 
 1.0.0
 
@@ -17,5 +17,5 @@ Release Notes
 * Configurable Mapping from Jira projects to Hub projects. Supports a many to many mapping.
 * Configurable policy violations to create tickets for.
 * Creates tickets when a Component in a Project/Version violates a defined Policy Rule.
-* Closes tickets for Components that violate a Policy Rule, when that violation is overridden.
+* Resolves tickets for Components that violate a Policy Rule, when that violation is overridden.
 * Re-opens tickets when a new notification is sent out for the same Hub Project/Version, Component, and violation.
