@@ -5,7 +5,7 @@ Release Notes
 1. Support for 6.4.0 to 7.0.11
 1. Creating our own Issue Types / Custom Fields / Screen / Configurations/ Workflows
 1. Handling Vulnerability Notifications
-1. 1. All vulnerabilities generated for your mapped project will generate tickets
+* * All vulnerabilities generated for your mapped project will generate tickets
 1. Handling deletions
 1. 1. Any removal of policy violations, overrides or vulnerabilities will resolve tickets (3.3.1 required)
 1. Hub Jira Configuration now shows errors that occurred during job run (Hub connection, ticket creation, permission errors, etc)
