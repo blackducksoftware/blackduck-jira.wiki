@@ -7,7 +7,7 @@ Release Notes
 . Handling Vulnerability Notifications
 ..  All vulnerabilities generated for your mapped project will generate tickets
 . Handling deletions
-. . Any removal of policy violations, overrides or vulnerabilities will resolve tickets (3.3.1 required)
+.. Any removal of policy violations, overrides or vulnerabilities will resolve tickets (3.3.1 required)
 . Hub Jira Configuration now shows errors that occurred during job run (Hub connection, ticket creation, permission errors, etc)
 
 1.0.0
