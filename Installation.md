@@ -1,4 +1,4 @@
-## Installation
+## JIRA Plugin Installation
 
 Be sure to review the Prerequisites section on the Usage and Administration page for your version of the plugin.
 
