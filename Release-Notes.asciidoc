@@ -1,8 +1,16 @@
 Release Notes
 
+3.0.0
+
+1. Support for JIRA version 7.1.x
+
+2.0.1
+
+1. Configuration screen Reset button
+
 2.0.0
 
-1. Support for 6.4.0 to 7.0.11
+1. Support for JIRA version 6.4.0 to 7.0.11
 1. Creating our own Issue Types / Custom Fields / Screen / Configurations/ Workflows
 1. Handling Vulnerability Notifications
 . All vulnerabilities generated for your mapped project will generate tickets
