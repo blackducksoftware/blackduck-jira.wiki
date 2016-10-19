@@ -2,7 +2,7 @@ Release Notes
 
 3.0.0
 
-1. Support for JIRA version 7.1.x
+1. Runs only on JIRA version 7.1.x or later.
 
 2.0.1
 
