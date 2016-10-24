@@ -4,4 +4,5 @@ In Jira 7.0 :
 
 
 ### Version 2.0.1, 3.0.0
+- If upgrading from a previous version of the Hub Jira plugin, the plugin will not recognize JIRA issues created by an earlier version of the plugin.
 - If upgrading from a previous version of the Hub Jira plugin, you may need to clear your browser cache in order to render the Hub Jira configuration page correctly
