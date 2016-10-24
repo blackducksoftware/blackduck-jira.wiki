@@ -8,6 +8,8 @@ Release Notes
 
 1. Runs on JIRA version JIRA version 6.4.0 to 7.0.11.
 1. Configuration screen Reset button
+1. Configurable user groups
+1. Auto resolution of tickets if vulnerability count reaches 0
 
 2.0.0
 
