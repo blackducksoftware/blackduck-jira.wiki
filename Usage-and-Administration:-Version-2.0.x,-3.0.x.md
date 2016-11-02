@@ -44,7 +44,7 @@ If you want to see the logs from the Hub Jira plugin, to see issues that get log
 IMPORTANT : Errors that occur during the run of the scheduled job (Ex: connection to the Hub, internal failure, cannot created tickets, etc.) will appear at the bottom of the Hub Jira configuration. You can use the trash can icon next to each message to clear that message. In 2.0.1 and later, the Reset button that appears below the error messages should *only* be used if the same error keeps recurring every time the scheduled task runs due to a notification that the plugin cannot handle. The reset button causes the plugin to skip over all notifications generated between the last successful run and the time the reset button is pressed, so it should only be used when the plugin is stuck on a notification it cannot handle.
 
 ## Configuration for managers
-1. In order to perform project mapping outside of system admin privilege please access the following url
+1. In order to perform project mapping outside of system admin privilege please log into JIRA and access the following url
 1. (JIRA url)/plugins/servlet/hub-jira-integration
 1. In version 2.0.0, the JIRA group 'hub-jira' must exist. In 2.0.1 and later, the administrator specifies the group whose users can administer the plugin.
 1. Users who should have access to the configuration page must be added to this group.
