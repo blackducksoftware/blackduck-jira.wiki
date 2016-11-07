@@ -9,3 +9,4 @@
 ### Hub Vulnerability Notifications:
 * Create JIRA issue on first vulnerability status change: Since Hub 3.3.1
 * Add JIRA issue comment on each vulnerability status change: Since Hub 3.3.1
+* Loading (clicking on) a vulnerable-bom-components link from a browser will load the Project Version's Vulnerability view in the Hub: Since Hub 3.4.0.
