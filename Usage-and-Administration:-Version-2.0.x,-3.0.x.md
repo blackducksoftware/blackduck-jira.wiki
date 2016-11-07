@@ -93,7 +93,7 @@ The description below describes the default ticket handling, which includes auto
 
 ## Disabling Automatic Resolving and Re-Opening of Issues
 
-This feature is available as of Hub Jira Plugin 3.1.0.
+This feature is available as of Hub Jira Plugin 3.0.1.
 
 To disable the automatic resolving and re-opening of issues for a JIRA project:
 
@@ -107,6 +107,6 @@ To disable the automatic resolving and re-opening of issues for a JIRA project:
 
 ## Periodic Task Timeout
 
-This feature is available as of Hub Jira Plugin 3.1.0.
+This feature is available as of Hub Jira Plugin 3.0.1.
 
 Creation and update of JIRA issues is performed by a periodic task that is scheduled to run at an interval specified in the Hub Jira Plugin configuration ("Interval between updates (in minutes)"). The periodic task will be cancelled if it does not complete in an time period equal to the interval times 4. If the task does time out, it will try again at the next interval to process the notifications it did not complete when it was cancelled. If the task is timing out frequently, you may be able to reduce the number of task timeouts by increasing the "Interval between updates (in minutes)" value on the Hub Jira configuration screen. For example, increasing the interval from 1 to 2 increases the task timeout period from 4 minutes to 8 minutes.
