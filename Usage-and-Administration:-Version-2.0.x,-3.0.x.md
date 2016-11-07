@@ -49,7 +49,7 @@ IMPORTANT : Errors that occur during the run of the scheduled job (Ex: connectio
 1. In version 2.0.0, the JIRA group 'hub-jira' must exist. In 2.0.1 and later, the administrator specifies the group whose users can administer the plugin.
 1. Users who should have access to the configuration page must be added to this group.
 
-## Ticket handling
+## Configuration Setup
 
 - The first time the scheduled job runs it will create the following Hub-specific JIRA objects:
     1. 2 Issue Types - Hub Policy Violation and Hub Security Vulnerability
@@ -69,9 +69,11 @@ Hub Workflow :
 
 - In all future runs the scheduled job will attempt to setup/validate all of the Hub-specific JIRA objects in order to maintain the environment that the plugin expect
 
-## Usage
+## Ticket handling
 
 See [Feature Support by Hub Version](https://github.com/blackducksoftware/hub-jira/wiki/Feature-Support-by-Hub-Version) for details on which plugin features are supported by Hub version.
+
+The description below describes the default ticket handling, which includes automatic resolving and re-opening of JIRA issues based on Hub events. The instructions for disabling the resolving and re-opening of JIRA issues by the plugin are included in the Disabling Automatic Resolving and Re-Opening of Issues below.
 
 - Tickets will only be created if :
     1. For Policy Violations : 
@@ -88,3 +90,15 @@ See [Feature Support by Hub Version](https://github.com/blackducksoftware/hub-ji
 - Policy Violation Tickets will only be re-opened if : 
     - They have the Resolved status (Policy Violation Tickets will not be re-opened by the plugin if the status is Closed)
     - The Component in the Hub with a violation has the violation override removed OR that Component is re-added to the BOM
+
+## Disabling Automatic Resolving and Re-Opening of Issues
+
+To disable the automatic resolving and re-opening of issues for a JIRA project:
+
+1. Disable the periodic task by going to Admin > Add-ons > Manage add-ons, expand the Hub Jira Plugin panel, and click Disable.
+1. Go to the JIRA Project setup by going to Admin > Projects, and click on the project name. 
+1. In the Workflows section, click on the Workflow Scheme. You'll see that the Hub Policy Violation and Hub Security Vulnerability issue types are assigned to the BDS Hub PlugIn Workflow. 
+1. Move the Hub Policy Violation and Hub Security Vulnerability issue types to another workflow listed on that screen (the "target workflow") by clicking on the (Assign) link in the target workflow row,  selecting the Hub Policy Violation and Hub Security Vulnerability issue types, and clicking Finish.
+1. Click Publish.
+1. On the Publish Workflows screen, map BDS Hub PlugIn Workflow states to target workflow states for each issue type.
+1. Click Associate.
