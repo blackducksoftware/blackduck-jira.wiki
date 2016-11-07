@@ -104,3 +104,9 @@ To disable the automatic resolving and re-opening of issues for a JIRA project:
 1. Click Publish.
 1. On the Publish Workflows screen, map BDS Hub PlugIn Workflow states to target workflow states for each issue type.
 1. Click Associate.
+
+## Periodic Task Timeout
+
+This feature is available as of Hub Jira Plugin 3.1.0.
+
+The Periodic Task is scheduled to run at an interval specified in the Hub Jira Plugin configuration. The periodic task will be cancelled if it does not complete in an time period equal to the interval times 4. If the task times out, it will try again at the next interval to process the notifications it did not complete when it was cancelled.
