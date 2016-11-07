@@ -1,6 +1,6 @@
 Release Notes
 
-3.1.0
+3.0.1
 
 1. Ability to disable automatic resolving and re-opening of issues.
 1. Vulnerable components link added to description for Hub Security Vulnerability issues.
