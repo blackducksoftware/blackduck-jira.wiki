@@ -93,6 +93,8 @@ The description below describes the default ticket handling, which includes auto
 
 ## Disabling Automatic Resolving and Re-Opening of Issues
 
+This feature is available as of Hub Jira Plugin 3.1.0.
+
 To disable the automatic resolving and re-opening of issues for a JIRA project:
 
 1. Disable the periodic task by going to Admin > Add-ons > Manage add-ons, expand the Hub Jira Plugin panel, and click Disable.
