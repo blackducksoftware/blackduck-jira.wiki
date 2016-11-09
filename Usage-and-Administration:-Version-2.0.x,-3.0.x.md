@@ -97,6 +97,7 @@ This feature is available as of Hub Jira Plugin 3.0.1.
 
 To disable the automatic resolving and re-opening of issues for a JIRA project:
 
+1. In the Hub Jira configuration screen, the JIRA project must be mapped to a Hub Project, and that configuration must have been saved. Perform this step if it has not already been done.
 1. Disable the periodic task by going to Admin > Add-ons > Manage add-ons, expand the Hub Jira Plugin panel, and click Disable.
 1. Go to the JIRA Project setup by going to Admin > Projects, and click on the project name. 
 1. In the Workflows section, click on the Workflow Scheme. You'll see that the Hub Policy Violation and Hub Security Vulnerability issue types are assigned to the BDS Hub PlugIn Workflow. 
