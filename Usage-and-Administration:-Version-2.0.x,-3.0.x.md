@@ -105,6 +105,7 @@ To disable the automatic resolving and re-opening of issues for a JIRA project:
 1. Click Publish.
 1. On the Publish Workflows screen, map BDS Hub PlugIn Workflow states to target workflow states for each issue type.
 1. Click Associate.
+1. Enable the plugin.
 
 ## Periodic Task Timeout
 
