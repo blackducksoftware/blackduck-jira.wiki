@@ -22,10 +22,10 @@ If you want to see the logs from the Hub Jira plugin, to see issues that get log
         log4j.additivity.com.blackducksoftware = false
 
 
-## Configuration for System Administrators
+## Initial Setup (System Administrator)
 
 1. Log into Jira as a System Admin
-1. If you plan to allow non-System Admin users to configure the hub-jira plugin: Determine which group(s) should be able to configure the hub-jira plugin, and make sure all users that should be able to configure the hub-jira plugin are assigned to those groups.
+1. If you plan to allow non-System Admin users to configure the hub-jira plugin: Determine which Jira user group(s) will be able to configure the hub-jira plugin, and make sure all users that should be able to configure the hub-jira plugin are assigned to those groups. These groups will be referred to as "configuration-enabled groups", and users in these groups will be referred to as "configuration-enabled users".
 1. Go to the "Add-ons" section
 1. Go to Hub Admin
 1. Configure Server connection configuration
@@ -46,9 +46,10 @@ If you want to see the logs from the Hub Jira plugin, to see issues that get log
 
 IMPORTANT: Errors that occur during the run of the periodic task (Ex: connection to the Hub, internal failure, cannot created tickets, etc.) will appear at the bottom of the Hub Jira configuration. The format of the date in each message is DD/MM/YYYY (v. 3.0.0) and MM/DD/YYYY (v. 3.0.1+). You can use the trash can icon next to each message to clear that message. In 2.0.1 and later, the Reset button that appears below the error messages should *only* be used if the same error keeps recurring every time the periodic task runs due to a notification that the plugin cannot handle. The reset button causes the plugin to skip over all notifications generated between the last successful run and the time the reset button is pressed, so it should only be used when the plugin is stuck on a notification it cannot handle.
 
-## Configuration for managers
-1. In order to perform project mapping outside of system admin privilege please log into JIRA and access the following url
-1. (JIRA url)/plugins/servlet/hub-jira-integration
+## Configuration (by a System Administrator, or a configuration-enabled user)
+
+1. Log into JIRA and access the following url
+> (JIRA url)/plugins/servlet/hub-jira-integration
 1. In version 2.0.0, the JIRA group 'hub-jira' must exist. In 2.0.1 and later, the administrator specifies the group whose users can administer the plugin.
 1. Users who should have access to the configuration page must be added to this group.
 
