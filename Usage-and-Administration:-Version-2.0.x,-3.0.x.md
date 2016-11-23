@@ -32,9 +32,10 @@ If you want to see the logs from the Hub Jira plugin, to see issues that get log
 1. Go to Hub Admin
 1. Configure Server connection configuration
 1. Go to Hub Jira (still in the "Add-ons" section)
-1. If you plan to allow non-System Admin users to configure the hub-jira plugin:
-  1. In the "Groups that can access the Hub Jira configuration" field: Add the groups that will have access to the hub-jira plugin configuration.
-1. If you do NOT plan to allow non-System Admin users to configure the hub-jira plugin:
+1. If you plan to allow non-System Admin users to configure the hub-jira plugin and you are using version 2.0.1 or later: In the Admin section:
+  1. In the "Groups that can access the Hub Jira configuration" field: Add the configuration-enabled groups.
+  1. Click Save.
+1. If you do NOT plan to allow non-System Admin users to configure the hub-jira plugin, configure the plugin:
   1. In the section "Interval"
     - In the field "Interval between updates (in minutes)", please enter the amount of time to wait before the plugin should wake up and check for Hub notifications and perform the necessary actions.
   1. In the section "Project Mapping"
@@ -43,12 +44,12 @@ If you want to see the logs from the Hub Jira plugin, to see issues that get log
   1. In the section "Ticket Criteria"
     - In the section "Create tickets for the selected policy violations"
         - Select the Policy violations that you want tickets for created for. (Disabled policies are shown in strikethrough font.)
-  1. Click Save in order to save the configuration
+  1. Click Save (near the bottom of the screen) in order to save the configuration
     - Note:  The user account of the user that saves the configuration is used to create/manage the tickets 
 
 IMPORTANT: Errors that occur during the run of the periodic task (Ex: connection to the Hub, internal failure, cannot created tickets, etc.) will appear at the bottom of the Hub Jira configuration. The format of the date in each message is DD/MM/YYYY (v. 3.0.0) and MM/DD/YYYY (v. 3.0.1+). You can use the trash can icon next to each message to clear that message. In 2.0.1 and later, the Reset button that appears below the error messages should *only* be used if the same error keeps recurring every time the periodic task runs due to a notification that the plugin cannot handle. The reset button causes the plugin to skip over all notifications generated between the last successful run and the time the reset button is pressed, so it should only be used when the plugin is stuck on a notification it cannot handle.
 
-## Configuration (by a System Administrator, or a configuration-enabled user)
+## Configuration by a configuration-enabled user
 
 1. Log into JIRA and access the following url
 > (JIRA url)/plugins/servlet/hub-jira-integration
