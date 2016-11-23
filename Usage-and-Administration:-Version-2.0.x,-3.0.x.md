@@ -25,23 +25,26 @@ If you want to see the logs from the Hub Jira plugin, to see issues that get log
 ## Configuration for System Administrators
 
 1. Log into Jira as a System Admin
-2. Go to the "Add-ons" section
-3. Go to Hub Admin
-4. Configure Server connection configuration
-5. Go to Hub Jira (still in the "Add-ons" section)
-6. In the section "Interval"
+1. If you plan to allow non-System Admin users to configure the hub-jira plugin: Determine which group(s) should be able to configure the hub-jira plugin, and make sure all users that should be able to configure the hub-jira plugin are assigned to those groups.
+1. Go to the "Add-ons" section
+1. Go to Hub Admin
+1. Configure Server connection configuration
+1. Go to Hub Jira (still in the "Add-ons" section)
+1. If you plan to allow non-System Admin users to configure the hub-jira plugin:
+  1. In the "Groups that can access the Hub Jira configuration" field: Add the groups that will have access to the hub-jira plugin configuration.
+1. If you do NOT plan to allow non-System Admin users to configure the hub-jira plugin:
+  1. In the section "Interval"
     - In the field "Interval between updates (in minutes)", please enter the amount of time to wait before the plugin should wake up and check for Hub notifications and perform the necessary actions.
-7. In the section "Project Mapping"
+  1. In the section "Project Mapping"
     - Enter the Jira Project in the left text field, and enter the Hub Project in the right text field
     - To add more mappings, Click the "Add Project Mapping" button
-8. In the section "Ticket Criteria"
+  1. In the section "Ticket Criteria"
     - In the section "Create tickets for the selected policy violations"
         - Select the Policy violations that you want tickets for created for. (Disabled policies are shown in strikethrough font.)
-9. Click Save in order to save the configuration
-    - IMPORTANT :  The user account of the user that saves the configuration is used to create/manage the tickets
-10. Create the 'hub-jira' group under admin->user  management->groups.  
+  1. Click Save in order to save the configuration
+    - Note:  The user account of the user that saves the configuration is used to create/manage the tickets 
 
-IMPORTANT : Errors that occur during the run of the periodic task (Ex: connection to the Hub, internal failure, cannot created tickets, etc.) will appear at the bottom of the Hub Jira configuration. The format of the date in each message is DD/MM/YYYY (v. 3.0.0) and MM/DD/YYYY (v. 3.0.1+). You can use the trash can icon next to each message to clear that message. In 2.0.1 and later, the Reset button that appears below the error messages should *only* be used if the same error keeps recurring every time the periodic task runs due to a notification that the plugin cannot handle. The reset button causes the plugin to skip over all notifications generated between the last successful run and the time the reset button is pressed, so it should only be used when the plugin is stuck on a notification it cannot handle.
+IMPORTANT: Errors that occur during the run of the periodic task (Ex: connection to the Hub, internal failure, cannot created tickets, etc.) will appear at the bottom of the Hub Jira configuration. The format of the date in each message is DD/MM/YYYY (v. 3.0.0) and MM/DD/YYYY (v. 3.0.1+). You can use the trash can icon next to each message to clear that message. In 2.0.1 and later, the Reset button that appears below the error messages should *only* be used if the same error keeps recurring every time the periodic task runs due to a notification that the plugin cannot handle. The reset button causes the plugin to skip over all notifications generated between the last successful run and the time the reset button is pressed, so it should only be used when the plugin is stuck on a notification it cannot handle.
 
 ## Configuration for managers
 1. In order to perform project mapping outside of system admin privilege please log into JIRA and access the following url
