@@ -39,7 +39,7 @@ If you want to see the logs from the Hub Jira plugin, to see issues that get log
 
 ## Configuration by a configuration-enabled user
 
-1. Log into JIRA and access the following url: (JIRA url)/plugins/servlet/hub-jira-integration
+Configuration-enabled users (set up by a System Administrator as described above) will be able to configure the plugin by accessing the following URL: (JIRA url)/plugins/servlet/hub-jira-integration
 
 ## Plugin Configuration
 
