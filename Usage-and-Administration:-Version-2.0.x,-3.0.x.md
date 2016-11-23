@@ -26,7 +26,7 @@ If you want to see the logs from the Hub Jira plugin, to see issues that get log
 
 1. Log into Jira as a System Admin.
 1. If you plan to allow non-System Admin users to configure the hub-jira plugin: 
-  1. For version 2.0.0: Create a JIRA group named hub-jira. Any users added to this group will be able to configure the hub-jira plugin. These users are referred to as "configuration-enabled users"
+  1. For version 2.0.0: Create a JIRA group named hub-jira, and add users to it. Any users added to this group will be able to configure the hub-jira plugin. These users are referred to as "configuration-enabled users"
   1. For later versions: Determine which Jira user group(s) will be able to configure the hub-jira plugin, and make sure all users that should be able to configure the hub-jira plugin are assigned to those groups. These groups are referred to as "configuration-enabled groups", and users in these groups will are to as "configuration-enabled users".
 1. Go to the "Add-ons" section
 1. Go to Hub Admin
