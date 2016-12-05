@@ -1,6 +1,7 @@
 ### Pre-requisites
 - Must have the Hub Admin plugin (hub-atlassian-config) plugin installed and configured on your Jira server. You can download the Hub Admin plugin [here](https://github.com/blackducksoftware/hub-atlassian-config/releases). The [Installation](https://github.com/blackducksoftware/hub-jira/wiki/Installation) page outlines the steps for installing a JIRA plugin.
-- Atlassian JIRA [6.4 - 7.0.11]
+- Atlassian JIRA [6.4 - 7.0.11] for 2.0x
+- Atlassian JIRA [7.1.0 - 7.2.x] for 3.0x
 - Hub 3.3.1 or newer (see [Feature Support by Hub version](https://github.com/blackducksoftware/hub-jira/wiki/Feature-Support-by-Hub-Version))
 
 ## Logging
