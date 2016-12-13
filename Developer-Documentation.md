@@ -49,7 +49,7 @@ The important classes are:
 * JiraNotificationProcessor uses ConverterLookupTable to get, for each incoming notification, the appropriate Converter.
 * ConverterLookupTable has a Map that maps notification types (NotificationItem subclasses) to converters.
 * A Converter converts a notification into one or more Events. Each Converter is notification-type-specific.
-* An Event may be a PolicyEvent or a VulnerabilityEvent. Their interface is the identical, but they use type-specific overridden methods to generate the values they return (e.g. getUniquePropertyKey(), getIssueSummary(), getIssueDescription(), etc.).
+* An Event may be a PolicyEvent or a VulnerabilityEvent. Their interface is identical, but they use type-specific overridden methods to generate the values they return (e.g. getUniquePropertyKey(), getIssueSummary(), getIssueDescription(), etc.).
 * JiraIssueHandler knows how to create/update issues in JIRA. An Event tells it what to do.
 
 ![Design Diagram](https://github.com/blackducksoftware/hub-jira/blob/master/src/main/resources/Design_v01.png)
