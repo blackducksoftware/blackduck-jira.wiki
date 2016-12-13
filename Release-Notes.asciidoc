@@ -1,23 +1,23 @@
-Release Notes
+## Release Notes
 
-3.0.1
+### 3.0.1
 
 1. Ability to disable automatic resolving and re-opening of issues.
 1. Vulnerable components link added to description for Hub Security Vulnerability issues.
 1. Periodic task time out of (interval * 4) minutes.
 
-3.0.0
+### 3.0.0
 
 1. Runs only on JIRA version 7.1.x or later.
 
-2.0.1
+### 2.0.1
 
 1. Runs on JIRA version JIRA version 6.4.0 to 7.0.11.
 1. Configuration screen Reset button
 1. Configurable user groups
 1. Auto resolution of tickets if vulnerability count reaches 0
 
-2.0.0
+### 2.0.0
 
 1. Support for JIRA version 6.4.0 to 7.0.11
 1. Creating Black Duck-specific Issue Types / Custom Fields / Screen / Configurations/ Workflows
@@ -27,12 +27,12 @@ Release Notes
 . Any removal of policy violations, overrides or vulnerabilities will resolve tickets (3.3.1 required)
 1. Hub JIRA Configuration now shows errors that occurred during job run (Hub connection, ticket creation, permission errors, etc)
 
-1.0.0
+### 1.0.0
 
-* Hub Jira configuration located in the Add-Ons section.
-* Configurable Interval between notification checks/ticket creation.
-* Configurable Mapping from Jira projects to Hub projects. Supports a many to many mapping.
-* Configurable policy violations to create tickets for.
-* Creates tickets when a Component in a Project/Version violates a defined Policy Rule.
-* Resolves tickets for Components that violate a Policy Rule, when that violation is overridden.
-* Re-opens tickets when a new notification is sent out for the same Hub Project/Version, Component, and violation.
+. Hub Jira configuration located in the Add-Ons section.
+. Configurable Interval between notification checks/ticket creation.
+. Configurable Mapping from Jira projects to Hub projects. Supports a many to many mapping.
+. Configurable policy violations to create tickets for.
+. Creates tickets when a Component in a Project/Version violates a defined Policy Rule.
+. Resolves tickets for Components that violate a Policy Rule, when that violation is overridden.
+. Re-opens tickets when a new notification is sent out for the same Hub Project/Version, Component, and violation.
