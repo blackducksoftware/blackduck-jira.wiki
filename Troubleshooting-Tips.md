@@ -1,6 +1,29 @@
 To troubleshoot any issues with the Hub Jira plugin:
 
-Steps that can be performed by a manager
+## Steps that can be performed by a configuration-enabled user
 
-1. Go to the Hub Jira configuration (In JIRA: Admin > Add ons > Hub Jira). Scroll to the bottom of the page. If the section Ticket Creation Errors exists, use the error message timestamp to look for error messages that may be related to the problem you are experiencing. Use the "+" icon to see more details about each error message (if they are available). 
+1. Go to the Hub Jira configuration (In JIRA: Admin > Add ons > Hub Jira). 
+1. Scroll to the bottom of the page. 
+1. If the section Ticket Creation Errors exists, use the error message timestamp to look for error messages that may be related to the problem you are experiencing. Use the "+" icon to see more details about each error message (if they are available). 
 
+## Steps that must be performed by a JIRA Administrator AND a user
+
+A JIRA Administrator needs to enable debug-level logging (if it has not already been enabled):
+
+1. In JIRA, go to Admin > System.
+1. Click on Logging and profiling.
+1. If com.blackducksoftware.integration does not appear in the Package name list, click Configure logging level for another package to add it.
+1. Set the logging level for com.blackducksoftware.integration to TRACE or DEBUG.
+
+A JIRA user should then reproduce the problem.
+
+A JIRA Administrator should then get the log file:
+
+1. In JIRA, go to Admin > System.
+1. Click on Atlassian support tools.
+1. Click on the Support Zip tab.
+1. Deselect all checkboxes except Tomcat Logs and Limit File Sizes.
+1. Click Create.
+1. The path is show on the screen ("Your support zip file is ready and can be found at: ...). Retrieve the support zip from the server. 
+1. Unzip the support zip file.
+1. The file catalina.out should contain log messages (from com.blackducksoftware.integration classes) that will help troubleshoot the issue.
