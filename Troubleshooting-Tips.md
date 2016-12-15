@@ -25,5 +25,5 @@ A JIRA Administrator should then get the log file:
 1. Deselect all checkboxes except Tomcat Logs and Limit File Sizes.
 1. Click Create.
 1. The path is show on the screen ("Your support zip file is ready and can be found at: ...). Retrieve the support zip from the server. 
-1. Unzip the support zip file.
-1. The file tomcat-logs/catalina.out should contain log messages (from com.blackducksoftware.integration classes) that will help troubleshoot the issue.
+
+The file tomcat-logs/catalina.out (within the support zip file) should contain log messages (from com.blackducksoftware.integration classes) that will help troubleshoot the issue.
