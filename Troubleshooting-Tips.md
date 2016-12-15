@@ -15,7 +15,7 @@ A JIRA Administrator needs to enable debug-level logging (if it has not already 
 1. If com.blackducksoftware.integration does not appear in the Package name list, click Configure logging level for another package to add it.
 1. Set the logging level for com.blackducksoftware.integration to TRACE or DEBUG.
 
-A JIRA user should then reproduce the problem.
+A JIRA user should then reproduce the problem (which should cause debug messages to be written to the log).
 
 A JIRA Administrator should then get the log file:
 
