@@ -6,7 +6,7 @@ To troubleshoot any issues with the Hub Jira plugin:
 1. Scroll to the bottom of the page. 
 1. If the section Ticket Creation Errors exists, use the error message timestamp to look for error messages that may be related to the problem you are experiencing. Use the "+" icon to see more details about each error message (if they are available). 
 
-## Steps that must be performed by a JIRA Administrator AND a user
+## Steps that require both a JIRA Administrator and a user
 
 A JIRA Administrator needs to enable debug-level logging (if it has not already been enabled):
 
