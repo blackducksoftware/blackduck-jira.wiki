@@ -8,6 +8,8 @@
 
 [Release Notes](https://github.com/blackducksoftware/hub-jira/wiki/Release-Notes)
 
+[Troubleshooting Tips] (https://github.com/blackducksoftware/hub-jira/wiki/Troubleshooting-Tips)
+
 [Known Issues](https://github.com/blackducksoftware/hub-jira/wiki/Known-Issues)
 
 [Developer Documentation](https://github.com/blackducksoftware/hub-jira/wiki/Developer-Documentation)
