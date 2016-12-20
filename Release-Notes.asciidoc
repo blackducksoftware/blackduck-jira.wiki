@@ -1,3 +1,11 @@
+### 3.0.1
+
+. Ability to safely disable BDS Hub Plugin Workflow to turn off automation state transitions.
+. Fixed bug with rare configuration save errors when policy rule descriptions introduced bad characters
+. Fixed bug when at times tickets were created even though no policy rules were enabled
+. Fixed error time stamp in event where time stamp was truncated
+. For components with vulnerabilities, description now has link to the Hub
+
 ### 3.0.0
 
 1. Runs only on JIRA version 7.1.x or later.
