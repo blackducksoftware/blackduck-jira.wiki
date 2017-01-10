@@ -103,7 +103,7 @@ The description below describes the default ticket handling, which includes auto
     - They have the Resolved status (Policy Violation Tickets will not be re-opened by the plugin if the status is Closed)
     - The Component in the Hub with a violation has the violation override removed OR that Component is re-added to the BOM
 
-## Disabling Automatic Resolving and Re-Opening of Issues
+## Replacing the Workflow / Disabling Automatic Resolving and Re-Opening of Issues
 
 This feature is available as of Hub Jira Plugin 3.0.1.
 
