@@ -1,5 +1,5 @@
 ### 3.0.2
-* Fixed a bug that, under some circumstances, prevented the Add-on "Installing" screen from automatically closing after plugin was installed.
+* Fixed a bug that could prevent the Add-on "Installing" screen from automatically closing after plugin was installed.
 * Fixed a bug that could prevent Policy Violation issues from being created (a NullPointerException in HubFieldScreenSchemeSetup.addHubTabToScreen()).
 
 ### 3.0.1
