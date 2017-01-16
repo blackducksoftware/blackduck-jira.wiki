@@ -1,9 +1,9 @@
 ### Version 1.0.0-3.0.0
-    - If any Hub policy rule description contains an embedded linefeed character, Hub Jira configuration save will fail. (Trailing newlines do not cause a problem.)
+- If any Hub policy rule description contains an embedded linefeed character, Hub Jira configuration save will fail. (Trailing newlines do not cause a problem.)
 
 ### Version 2.0.0, 2.0.1
 In Jira 7.0 : 
-    - In the Hub-specific Issue Types, the Black Duck Hub web-panel will not appear, so the Hub-specific custom fields will show up just like any other custom fields in the Details section
+- In the Hub-specific Issue Types, the Black Duck Hub web-panel will not appear, so the Hub-specific custom fields will show up just like any other custom fields in the Details section
 
 
 ### Version 2.0.1, 3.0.0
