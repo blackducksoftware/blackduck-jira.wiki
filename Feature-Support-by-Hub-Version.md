@@ -10,9 +10,6 @@ These links appear in the descriptions of Vulnerability issues.
 These links appear in the description of all issues.
 * When the user is already logged into the Hub in the same browser: Since Hub 3.4.2
 
-#### Planned improvements
-All links to the Hub will work (and will re-direct to the Hub login screen when the user is not already logged in) in a future version of the Hub.
-
 ### Hub Policy Violation Notifications:
 * Create JIRA issue on new Hub policy violation: Since Hub 3.0
 * Resolve JIRA issue when violation overridden: Since Hub 3.2.0
