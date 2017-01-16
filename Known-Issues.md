@@ -4,6 +4,9 @@
 ### Version 3.0.1 and later
 - If the user is not already logged into the Hub in the same browser, the link to vulnerable components that appears in Vulnerability issue descriptions will not work correctly.
 
+### Version 3.0.1
+- Under certain circumstances (depending on the custom fields that exist on the JIRA system) the periodic task can throw a null pointer exception in HubFieldScreenSchemeSetup.addHubTabToScreen, preventing policy violation issues from being created.
+
 ### Version 1.0.0-3.0.0
 - If any Hub policy rule description contains an embedded linefeed character, Hub Jira configuration save will fail. (Trailing newlines do not cause a problem.)
 
