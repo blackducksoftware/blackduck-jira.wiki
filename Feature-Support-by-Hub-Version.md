@@ -3,11 +3,11 @@
 ### Links to Hub pages
 
 #### Vulnerable Components
-These links appear in the descriptions of Vulnerability issues.
+These links appear in the descriptions of Vulnerability issues created with version 3.0.1 (or later) of the plugin.
 * When the user is already logged into the Hub in the same browser: Since Hub 3.4
 
 #### Project version
-These links appear in the description of all issues.
+These links appear in the description of all issues created with version 3.1.0 (or later) of the plugin.
 * When the user is already logged into the Hub in the same browser: Since Hub 3.4.2
 
 ### Hub Policy Violation Notifications:
