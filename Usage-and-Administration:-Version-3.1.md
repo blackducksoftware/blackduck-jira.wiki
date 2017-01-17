@@ -98,7 +98,7 @@ Hub Workflow :
 
 - In all future runs the scheduled job will attempt to setup/validate all of the Hub-specific JIRA objects in order to maintain the environment that the plugin expect
 
-## Ticket handling
+## Plugin Operation (Ticket Creation)
 
 See [Feature Support by Hub Version](https://github.com/blackducksoftware/hub-jira/wiki/Feature-Support-by-Hub-Version) for details on which plugin features are supported by Hub version.
 
