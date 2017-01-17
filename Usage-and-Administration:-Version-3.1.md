@@ -111,7 +111,7 @@ The description below describes the default ticket handling, which includes auto
         - That Hub Project is mapped to a JIRA Project
     2. For Vulnerabilities :
         - Creation of tickets for Vulnerabilities is enabled on the plugin configuration screen
-        - A Component in the Hub is added to the BOM which has vulnerabilities
+        - A Component in the Hub is added to the BOM which has vulnerabilities, or, due to a change to the Knowlege Base, vulnerabilities are added/changed/removed, and the result is that the component has at least one vulnerability.
         - That Hub Project is mapped to a JIRA Project
 - Policy Violation Tickets will only be Resolved if:
     - A Component in the Hub with a violation has that violation overridden OR that Component is removed from the BOM
@@ -129,8 +129,6 @@ The description below describes the default ticket handling, which includes auto
     - The Vulnerability Issue Type is configured to use the BDS Hub Plugin Workflow (this is the default configuration)
 
 ## Replacing the Workflow / Disabling Automatic Resolving and Re-Opening of Issues
-
-This feature is available as of Hub JIRA Plugin 3.0.1.
 
 To disable the automatic resolving and re-opening of issues for a JIRA project:
 
