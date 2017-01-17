@@ -1,8 +1,12 @@
 ### 3.1.0
 * Split the configuration screen into 3 tabs.
 * Ability to create a mapping of Hub-source fields to JIRA issue fields, such that the data from the Hub is written into both fields.
+* Ability to disable Vulnerability issue creation.
 * Displays the version of the plugin on the configuration screen.
 * Uses different Avatars for Policy Violation and Vulnerability issues.
+* Configuration screen: Improvements to error message display.
+* New issues now contain a link to the Hub project.
+* New vulnerability issues: Improved the link display text on the link to the Hub vulnerable components screen.
 
 ### 3.0.2
 * Fixed a bug that could prevent the Add-on "Installing" screen from automatically closing after plugin was installed (caused by an attempt to open a log file that could fail depending on directory permissions).
