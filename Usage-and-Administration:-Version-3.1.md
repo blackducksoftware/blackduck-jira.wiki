@@ -110,15 +110,23 @@ The description below describes the default ticket handling, which includes auto
         - That Policy Rule is selected in the Hub JIRA config
         - That Hub Project is mapped to a JIRA Project
     2. For Vulnerabilities :
+        - Creation of tickets for Vulnerabilities is enabled on the plugin configuration screen
         - A Component in the Hub is added to the BOM which has vulnerabilities
         - That Hub Project is mapped to a JIRA Project
-- Policy Violation Tickets will only be Resolved if :
-    - A Component in the Hub with a violation has that violation overriden OR that Component is removed from the BOM
+- Policy Violation Tickets will only be Resolved if:
+    - A Component in the Hub with a violation has that violation overridden OR that Component is removed from the BOM
     - That Policy Rule is selected in the Hub JIRA config
     - That Hub Project is mapped to a JIRA Project
-- Policy Violation Tickets will only be re-opened if : 
+    - The Policy Violation Issue Type is configured to use the BDS Hub Plugin Workflow
+- Policy Violation Tickets will only be re-opened if: 
     - They have the Resolved status (Policy Violation Tickets will not be re-opened by the plugin if the status is Closed)
     - The Component in the Hub with a violation has the violation override removed OR that Component is re-added to the BOM
+    - The Policy Violation Issue Type is configured to use the BDS Hub Plugin Workflow (this is the default configuration)
+- Vulnerability Tickets will only be Resolved if:
+    - Creation of tickets for Vulnerabilities is enabled on the plugin configuration screen
+    - The corresponding Component in the Hub Project is removed from the BOM, or due to a change in the Knowledge Base, there are no more vulnerabilities on that component.
+    - That Hub Project is mapped to a JIRA Project
+    - The Vulnerability Issue Type is configured to use the BDS Hub Plugin Workflow (this is the default configuration)
 
 ## Replacing the Workflow / Disabling Automatic Resolving and Re-Opening of Issues
 
