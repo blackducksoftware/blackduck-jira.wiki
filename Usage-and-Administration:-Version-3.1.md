@@ -122,9 +122,14 @@ The description below describes the default ticket handling, which includes auto
     - They have the Resolved status (Policy Violation Tickets will not be re-opened by the plugin if the status is Closed)
     - The Component in the Hub with a violation has the violation override removed OR that Component is re-added to the BOM
     - The Policy Violation Issue Type is configured to use the BDS Hub Plugin Workflow (this is the default configuration)
-- Vulnerability Tickets will only be Resolved if:
+- Vulnerability Tickets will only be resolved if:
     - Creation of tickets for Vulnerabilities is enabled on the plugin configuration screen
     - The corresponding Component in the Hub Project is removed from the BOM, or due to a change in the Knowledge Base, there are no more vulnerabilities on that component.
+    - That Hub Project is mapped to a JIRA Project
+    - The Vulnerability Issue Type is configured to use the BDS Hub Plugin Workflow (this is the default configuration)
+- Vulnerability Tickets will only be re-opened if:
+    - Creation of tickets for Vulnerabilities is enabled on the plugin configuration screen
+    - The corresponding Component in the Hub Project is added to the BOM, or due to a change in the Knowledge Base, there are new, updated, or deleted vulnerabilities on that component, resulting in at least one vulnerability on that component.
     - That Hub Project is mapped to a JIRA Project
     - The Vulnerability Issue Type is configured to use the BDS Hub Plugin Workflow (this is the default configuration)
 
