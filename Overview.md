@@ -8,7 +8,7 @@ JIRA is issue tracking software that enables software development organizations 
 
 ## Purpose
 
-The Hub JIRA plugin is designed for organizations that use JIRA and want to Hub-detected issues the same way they track other software-related issues: In JIRA. It enables them to use the Hub to detect open source security risks and policy violations, and use JIRA to track those issues through the various steps required to investigate and eventually resolve each one.
+The Hub JIRA plugin is designed for organizations that use JIRA and want to manage open source-related issues the same way they track other software-related issues: In JIRA. It enables them to use the Hub to detect open source security risks and policy violations, and use JIRA to track those issues through the various steps required to investigate and eventually resolve each one.
 
 The Hub JIRA plugin reads notifications from the Hub. The Hub generates notifications as important events occur. Here are a few examples of events that generate notifications:
 * The introduction into a project BOM of a component with a known security vulnerability.
