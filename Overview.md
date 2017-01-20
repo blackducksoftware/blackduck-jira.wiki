@@ -1,4 +1,4 @@
-The Hub JIRA plugin is a JIRA add-on that pulls information from Black Duck Hub into JIRA.
+The Hub JIRA plugin is a JIRA add-on that enables organizations to use JIRA to manage and track issues related to their use of open source that are detected by Black Duck Hub.
 
 Black Duck Hub (usually referred to in this documentation as "the Hub") is new risk management tool designed to help you manage the logistics of using open source software in your organization.
 
