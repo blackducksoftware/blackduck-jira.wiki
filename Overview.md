@@ -11,7 +11,9 @@ The Hub JIRA plugin reads notifications from the Hub. The Hub generates notifica
 * The introduction into a project BOM of a component that violates a defined policy.
 * The manual override of a policy violation on a component.
 
-In response to the events (notifications) listed above, the Hub JIRA plugin can:
+In response to the example events (notifications) listed above, the Hub JIRA plugin can:
 * Create a JIRA issue to track security vulnerabilities on that component on that project.
 * Create a JIRA issue to track that policy violation on that component on that project.
 * Resolve the corresponding JIRA issue.
+
+Once the plugin has created an issue in JIRA, users can take advantage of JIRA's capabilities to track and manage those issues. Issue-specific metadata is pulled from the Hub into each plugin-created JIRA ticket, providing access to that data through JIRA's search and reporting capabilities.
