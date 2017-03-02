@@ -1,3 +1,11 @@
+### 3.1.1
+* Addressed an issue wherein a policy violation notification could be incorrectly created for an ignored component.
+* Addressed an issue wherein the documented methods for changing the logging level may be ineffective.
+* Addressed an issue wherein a Hub JIRA task may fail if the user receives notifications about projects to which they did not have access.
+* Addressed an issue wherein the Hub JIRA task may fail with the message Could not find the link 'policy-rule', these are the available links.
+* Default logging level is now set to INFO for com.blackducksoftware.integration, and WARN for everything else called by the plugin. This avoids highly-verbose INFO-level SQL logging.
+* Auto-generated comments now display as Black Duck Hub JIRA-plugin auto-generated comment.
+
 ### 3.1.0
 * Split the configuration screen into 3 tabs.
 * Ability to create a mapping of Hub-source fields to JIRA issue fields, such that the data from the Hub is written into both fields.
