@@ -1,4 +1,6 @@
-# Building the Plugin
+# Dev Documentation
+
+## Building the Plugin
 
 1.0.0 - Requires Atlassian Plugin SDK version 5.0.13
 
