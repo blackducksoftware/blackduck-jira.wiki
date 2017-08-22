@@ -2,7 +2,7 @@
 
 ## Building the Plugin
 
-1.0.0 - Requires Atlassian Plugin SDK version 5.0.13
+3.3.x - Requires Atlassian Plugin SDK (amps) version 6.2.6
 
  You must install the SDK before you can build this version of the plugin. To build the plugin, you must do the following:
 
